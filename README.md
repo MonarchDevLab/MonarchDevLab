@@ -2,6 +2,14 @@
 
 
 <p align="center">
+  <img src="assets/banner.png" alt="Monolith Works - MonarchDevLab" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/banner.png" alt="Monolith Works - MonarchDevLab" width="100%" />
+</p>
+
+<p align="center">
   <a href="https://www.monolithworks.com.tr">
     <img src="https://raw.githubusercontent.com/MonarchDevLab/MonarchDevLab/main/assets/monolith-logo.svg" width="46" height="46" alt="Monolith Works" title="Monolith Works" />
   </a>
