@@ -7,12 +7,6 @@
 
 
 <p align="center">
-  <a href="https://www.monolithworks.com.tr">
-    <img src="https://raw.githubusercontent.com/MonarchDevLab/MonarchDevLab/main/assets/monolith-logo.svg" width="46" height="46" alt="Monolith Works" title="Monolith Works" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/MonarchDevLab/MonarchDevLab/main/assets/terminal-scramble.svg" width="100%" alt="Monolith Works Terminal Stream" />
 </p>
 
