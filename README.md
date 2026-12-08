@@ -1,8 +1,5 @@
 <div align="center">
 
-<p align="center">
-  <img src="assets/banner.png" alt="Monolith Works - MonarchDevLab" width="100%" />
-</p>
 
 <p align="center">
   <a href="https://www.monolithworks.com.tr">
