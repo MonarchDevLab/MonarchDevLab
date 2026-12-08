@@ -1,6 +1,8 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:ff642b,100:00edff&height=250&section=header&text=MONOLITH%20WORKS&fontSize=62&fontColor=020617&animation=fadeIn&fontAlignY=38&desc=Architects%20of%20Digital%20Evolution&descAlignY=60&descSize=20)
+<p align="center">
+  <img src="assets/banner.png" alt="Monolith Works - MonarchDevLab" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://www.monolithworks.com.tr">
